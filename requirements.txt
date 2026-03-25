@@ -1,0 +1,5 @@
+botbuilder-core
+botbuilder-integration-aiohttp
+aiohttp
+requests
+azure-identity
